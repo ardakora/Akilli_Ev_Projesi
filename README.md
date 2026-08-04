@@ -11,7 +11,7 @@ Tüm sistemi bir ana kontrolcü (Ekran ve Joystickli ESP32) veya basit web istek
 Herkese selam! Bugün size odamı nasıl "akıllı" hale getirdiğimi anlatacağım. Toplamda 3 farklı ESP kullandım.
 
 **1. Avize Kontrolü:**
-Ama bize mi söktüm? Hayır! Eski bir adaptörün dış kılıfını çıkarıp içindeki devreyi aldım. Bu kart ile 220 volt beslemesini bağladım ve adaptörün çıkışındaki 5 voltu ESP'ye besledim. Bir röle kullanarak avizemi kontrol edecek sistemi kurdum ve tüm sistemi avizenin kapağının içine gizleyerek kapattım. Dışarıdan hiçbir şey belli olmuyor!
+Eski bir adaptörün dış kılıfını çıkarıp içindeki devreyi aldım. Bu kart ile 220 volt beslemesini bağladım ve adaptörün çıkışındaki 5 voltu ESP'ye besledim. Bir röle kullanarak avizemi kontrol edecek sistemi kurdum ve tüm sistemi avizenin kapağının içine gizleyerek kapattım. Dışarıdan hiçbir şey belli olmuyor!
 
 **2. LED ve Havalandırma Kontrolü:**
 Odamdaki şerit LED ve havalandırma fanı aynı ESP'den kontrol ediliyor. 
